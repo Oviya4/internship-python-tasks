@@ -1,14 +1,31 @@
-# Web Scraper for Headlines & Quotes
+Python Internship Tasks
 
-A Python web scraper built with `requests` and `BeautifulSoup` that extracts public quotes, authors, and tags, cleans the text, and exports the first 20 records to `quotes.json`.
+About
 
-## Features
-- Polite scraping with custom User-Agent, request timeout, and delay between pages
-- Safe HTML parsing with `None` checks for missing elements
-- Centralized CSS selectors for easy updates
-- Clean JSON export (`quotes.json`)
+This repository contains Python programs completed as part of my Python internship tasks.
 
-## Setup
-Install the required libraries:
-```bash
-pip install requests beautifulsoup4
+Tasks Completed
+
+1. Number Guessing Game – A simple game where users guess a random number.
+2. Word Counter – Counts the number of words in a text file.
+3. Expense Tracker – Helps record and manage daily expenses.
+4. Calculator and Currency Converter – Performs basic calculations and currency conversion.
+5. Web Scraper – Extracts headlines and quotes from websites.
+
+Technologies Used
+
+- Python
+- Basic Python Concepts
+- File Handling
+- JSON
+- CSV
+
+Learning Outcomes
+
+- Improved Python programming skills.
+- Practised problem-solving.
+- Learned file handling and basic web scraping.
+
+Author
+
+Oviya E
