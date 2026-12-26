@@ -1,14 +1,14 @@
-# Personal Expense Tracker with CSV
+# Web Scraper for Headlines & Quotes
 
-A command-line Python application to record, view, filter, and summarize personal expenses using a persistent CSV file (`expenses.csv`).
+A Python web scraper built with `requests` and `BeautifulSoup` that extracts public quotes, authors, and tags, cleans the text, and exports the first 20 records to `quotes.json`.
 
 ## Features
-- Add new expenses with date (`YYYY-MM-DD`), category, amount, and optional note.
-- View all saved expenses with a running total.
-- Filter expenses by category or exact date.
-- View category-wise totals, entry counts, and percentage share.
-- Input validation for dates and positive numeric amounts.
+- Polite scraping with custom User-Agent, request timeout, and delay between pages
+- Safe HTML parsing with `None` checks for missing elements
+- Centralized CSS selectors for easy updates
+- Clean JSON export (`quotes.json`)
 
-## How to Run
+## Setup
+Install the required libraries:
 ```bash
-python expense_tracker.py
+pip install requests beautifulsoup4
